@@ -2,43 +2,31 @@
 
 📍 Jamnagar | ☕ Turning caffeine into scalable systems | 🚀 Ledgion, Keyking Founder
 
-Building things for the web, experimenting with AI, and trying my best not to break production on Fridays. 
+Building high-throughput distributed systems, AI agent infrastructure, and production web applications.
 
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) 
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) 
-![Tauri](https://img.shields.io/badge/-Tauri-24C8DB?style=flat&logo=tauri&logoColor=white) 
 ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat&logo=rust&logoColor=white) 
+![Tauri](https://img.shields.io/badge/-Tauri-24C8DB?style=flat&logo=tauri&logoColor=white) 
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 
-## 🔗 Start Here
+### ⚡ Featured Systems & Production Applications
 
-* 👑 [**Keyking**](https://github.com/Malaybhai11/keyking) - An API Aggregator to keep AI agents from falling asleep on the job. Built with Rust, keeping 1,000+ users happy across 20+ countries.
-* 🧠 [**synapse**](https://github.com/Malaybhai11/synapse) - A stateful AI Research OS that actually remembers things. It eats documents and spits out structured knowledge via RAG.
-* 📚 [**Ledgion**](https://github.com/Malaybhai11/Ledgion-Private) - A complete Education OS, because schools deserve much better software than they currently have.
-
-## 💻 Projects & Explorations
-
-* 🌍 [**SIH2025-CarbonX**](https://github.com/Malaybhai11/SIH2025-CarbonX) - Blockchain-powered Blue Carbon MRV system (saving the planet is a solid excuse to write code).
-* 🛡️ [**VikasSaptah2025-Shieldify**](https://github.com/Malaybhai11/VikasSaptah2025-Shieldify) - An AI Web Application Firewall that hopefully blocks the bad guys.
-* 🤖 [**Whatsapp_bot_professional**](https://github.com/Malaybhai11/Whatsapp_bot_professional) - Automating dairy business billing over WhatsApp, because nobody likes doing manual math.
-* 📱 [**wassist**](https://github.com/Malaybhai11/wassist) & [**automation-whatsapp**](https://github.com/Malaybhai11/automation-whatsapp) - Various scripts to make WhatsApp do my bidding.
-* 💻 [**IdeonIDE**](https://github.com/Malaybhai11/IdeonIDE) - A custom Integrated Development Environment, because apparently, I reinvent wheels for fun.
-* 📝 [**pdf-organiser**](https://github.com/Malaybhai11/pdf-organiser) - A desperate attempt to bring order to the chaos of my Downloads folder.
-* 🗃️ [**DSA-In-Public**](https://github.com/Malaybhai11/DSA-In-Public) - Me fighting with C++ pointers in public. 
-* 🗄️ [**SHEETS_TO_WHATSAPP**](https://github.com/Malaybhai11/SHEETS_TO_WHATSAPP) - Gluing Google Sheets to WhatsApp so data can flow freely.
-* 🎓 [**SkillSync**](https://github.com/Malaybhai11/skill_sync_nextjs) - A Next.js platform to sync skills and (hopefully) not desync my sanity.
-* 🏫 [**Attendance_App**](https://github.com/Malaybhai11/Attendance_App) - An app specifically designed to catch people skipping class.
-* 🏥 [**clinic-management**](https://github.com/Malaybhai11/clinic-management) - Software to keep doctors digitally organized.
-* 📊 [**biz-tracker**](https://github.com/Malaybhai11/biz-tracker) - Tracking business metrics so the numbers go up.
-* 🚗 [**auto-parts-tracker**](https://github.com/Malaybhai11/auto-parts-tracker) - Because even auto parts need a good database.
-* 🏢 [**Airavat-Security-Service**](https://github.com/Malaybhai11/airavat-security-services-website) - Official digital presence for Airavat security.
-* 🏡 [**neokpgroup.in**](https://github.com/Malaybhai11/neokpgroup.in) - A monetized hub for real estate and automotive services.
-* 📩 [**sms-saas**](https://github.com/Malaybhai11/sms-saas) - A SaaS platform for sending texts.
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| 👑 **Keyking** | High-concurrency API Aggregator ecosystem keeping AI agents at 100% inference uptime with multi-provider fallback across 20+ countries. | `Rust` `TypeScript` `Vite` | [Live App](https://keyking.ledgion.in) • [Code](https://github.com/Malaybhai11/keyking) |
+| 🧠 **Synapse OS** | Stateful AI Research OS ingesting documents into structured knowledge graphs with contradiction detection, hypothesis scoring, and RAG memory. | `TypeScript` `Python` `RAG` `Next.js` | [Code](https://github.com/Malaybhai11/synapse) |
+| 📚 **Ledgion OS** | Multi-tenant Education Operating System serving live institutions with biometric attendance, isolated financial ledgers, and exam workflows. | `Next.js` `TypeScript` `Convex` | [Live Platform](https://ledgion.in) |
+| 🌍 **SIH2025 CarbonX** | Blockchain-powered Blue Carbon MRV system enabling transparent telemetry logging and tokenized carbon credits via smart contracts. | `Next.js` `TypeScript` `Solidity` | [Code](https://github.com/Malaybhai11/SIH2025-CarbonX) |
+| 🕸️ **Web-Slinger Pet** | Zero-dependency interactive pixel-art canvas pet with Verlet rope physics that latches onto DOM buttons across any landing page. | `TypeScript` `Canvas` `Physics` | [Code](https://github.com/Malaybhai11/web-slinger-pet) |
+| 🛡️ **Shieldify AI** | AI-driven Web Application Firewall (WAF) providing real-time layer-7 threat detection and malicious payload filtering. | `Python` `Security` `AI` | [Code](https://github.com/Malaybhai11/VikasSaptah2025-Shieldify) |
+| 💻 **IdeonIDE** | Custom browser/desktop integrated development environment built from first principles for fast lightweight coding workflows. | `TypeScript` `React` `IDE` | [Code](https://github.com/Malaybhai11/IdeonIDE) |
+| 📈 **CommitPulse** | Developer commit telemetry and real-time GitHub activity pulse tracker. | `Next.js` `TypeScript` `Tailwind` | [Live App](https://commitpulse.vercel.app) • [Code](https://github.com/Malaybhai11/commitpulse) |
+| 🤖 **Wassist & WhatsApp Ops** | Automated SMB billing and operational messaging workflows bridging Google Sheets, ERP ledgers, and WhatsApp. | `TypeScript` `Node.js` `Automation` | [Code](https://github.com/Malaybhai11/wassist) |
 
 ## 🌐 Open Source Contributions
 
-I also roam around open-source land, occasionally fixing bugs and exploring cool codebases:
 * **UI/UX & Design:** Excalidraw, Formbricks
 * **Tools & Utilities:** Zod, Hoppscotch, Refined-GitHub
 * **Documentation & Data:** Docmost, Elastic-Charts, Engram
