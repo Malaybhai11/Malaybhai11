@@ -19,7 +19,7 @@ Follow for KeyKing releases and updates on the AI developer tools I’m building
 ![Tauri](https://img.shields.io/badge/-Tauri-24C8DB?style=flat&logo=tauri&logoColor=white) 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 
-### ⚡ Featured Systems & Production Applications
+## ⚡ Featured Systems & Production Applications
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
