@@ -4,6 +4,14 @@
 
 Building high-throughput distributed systems, AI agent infrastructure, and production web applications.
 
+## Try KeyKing
+
+KeyKing is a local AI gateway for Claude Code, Codex, and apps that use the OpenAI API. It keeps provider keys in an encrypted vault on your machine and switches to your next configured provider when a request hits an eligible rate limit or upstream error.
+
+[Download KeyKing](https://github.com/Malaybhai11/keyking/releases/latest) · [Read the docs](https://keyking.ledgion.in/docs) · [See the source](https://github.com/Malaybhai11/keyking)
+
+Follow for KeyKing releases and updates on the AI developer tools I’m building.
+
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) 
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) 
@@ -15,7 +23,7 @@ Building high-throughput distributed systems, AI agent infrastructure, and produ
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| 👑 **Keyking** | High-concurrency API Aggregator ecosystem keeping AI agents at 100% inference uptime with multi-provider fallback across 20+ countries. | `Rust` `TypeScript` `Vite` | [Live App](https://keyking.ledgion.in) • [Code](https://github.com/Malaybhai11/keyking) |
+| 👑 **Keyking** | Local AI gateway with encrypted key storage and automatic fallback across providers and models. | `Rust` `TypeScript` `Vite` | [Live App](https://keyking.ledgion.in) • [Code](https://github.com/Malaybhai11/keyking) |
 | 🧠 **Synapse OS** | Stateful AI Research OS ingesting documents into structured knowledge graphs with contradiction detection, hypothesis scoring, and RAG memory. | `TypeScript` `Python` `RAG` `Next.js` | [Code](https://github.com/Malaybhai11/synapse) |
 | 📚 **Ledgion OS** | Multi-tenant Education Operating System serving live institutions with biometric attendance, isolated financial ledgers, and exam workflows. | `Next.js` `TypeScript` `Convex` | [Live Platform](https://ledgion.in) |
 | 🌍 **SIH2025 CarbonX** | Blockchain-powered Blue Carbon MRV system enabling transparent telemetry logging and tokenized carbon credits via smart contracts. | `Next.js` `TypeScript` `Solidity` | [Code](https://github.com/Malaybhai11/SIH2025-CarbonX) |
